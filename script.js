@@ -7,7 +7,7 @@ let groceryList = [];
 let chatbotMinimized = false;
 
 // Gemini API configuration - Replace with your actual API key
-const GEMINI_API_KEY = 'AIzaSyAHX7Zus69ppfJxMwiHJjkpzKphmyEBkAk';
+const GEMINI_API_KEY = 'INSERT KEY';
 const GEMINI_API_URL = 'https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent';
 
 // Typical quantities for common grocery items (fallback data)
